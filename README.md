@@ -1,4 +1,5 @@
 # Icebreaker App - Project Overview
+
 An icebreaker is a short, engaging activity or question designed to spark conversation, build connection, and create a comfortable atmosphere within a group. Icebreakers help people open up, learn about one another, and strengthen team cohesion, especially in environments where collaboration and communication matter.
 
 As a team, you’ll be experiencing icebreakers regularly, particularly during your daily scrum (standup meetings). These quick moments at the start of a meeting can shift the energy, increase participation, and remind everyone that we’re not just teammates—we’re humans working together.
@@ -15,9 +16,11 @@ Every time a standup kicks off with an icebreaker powered by your own product, y
 And by the way, in the past, everyone has been answering same icebreaker question, with this app, each member can answer their own icebreaker question(s), how powerful is that.
 
 ## Technical Scope and Constraints
+
 For this challenge, you will be building the Icebreaker App as a frontend-only application.
 
 Let’s be clear:
+
 - **No** servers.
 - **No** databases.
 - **No** backend APIs.
@@ -26,10 +29,12 @@ Let’s be clear:
 This is intentionally a pure frontend project.
 
 You must build the application using:
+
 - React or Angular
 - Any complementary frontend tools or libraries (UI frameworks, component libraries, state management tools, routing libraries, etc.)
 
 ## Home Page - Category Selection
+
 The homepage is the entry point of the Icebreaker App. Its primary purpose is to allow users to quickly browse and select from a variety of icebreaker categories.
 
 The homepage must include at least 15 different icebreaker categories. Each category should be represented as a clearly styled button as shown in the image below:
@@ -37,6 +42,7 @@ The homepage must include at least 15 different icebreaker categories. Each cate
 ![Homepage Wireframe](homepage-wireframe.png)
 
 Examples of possible categories:
+
 - Work
 - Family
 - Food
@@ -55,14 +61,16 @@ Examples of possible categories:
 
 You are free to define and design your own categories as long as there are at least 15 categories. Each category has at least 30 icebreakers.
 
-**Rem
+**[IMPORTANT]: Each category should have at least 30 icebreakers questions**
 
 When a user clicks on a category, they should be redirected to the page below.
 
 ## Category Page - Icebrekers Viewer
+
 The Category Page displays the icebreakers for a selected category.
 
 The layout should include:
+
 - A **Back Button** positioned to the top-left corner, clicking on this button must return the user to the homepage (category selection page)..
 - A clear category title at the top e.g., "Would You Rather... Icebreakers"
 - A central card display area
@@ -71,6 +79,7 @@ The layout should include:
 ![Category page wireframe](category-page-wireframe.png)
 
 Note:
+
 - All cards are stacked visually
 - The active card appears on the right side by default
 - Additional cards may be slightly visible behind to indicate a stack.
@@ -86,17 +95,21 @@ Or whichever way you choose to stack the cards, you get the idea.
 Important:
 
 Users should be able to navigate between the icebreaker cards in two ways:
+
 1. **Drag Interaction (Primary Interaction)**
+
 - Cards must be draggable.
 - The user can drag a card from right to left to reveal the next card.
 - The motion should feel smooth and natural.
 - The interaction should mimic a swipe-style experience.
 
 2. **Button Navigation (Alternative Interaction)**
+
 - A **Previous** button navigates to the previous icebreaker.
 - A **Next** button navigates to the next icebreaker.
 
 ## Follow Ups
+
 - Should the icebreakers be randomized each time a category is opened, so the experience feels fresh and unpredictable?
 - Should each card movement trigger a subtle "card click" sound effect?
 - [Optional] should there be a shuffle button within a category? Instead of randomizing the entry, maybe users can reshuffle the deck at anytime.
