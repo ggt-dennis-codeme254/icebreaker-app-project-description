@@ -2,7 +2,7 @@ name: Linting on Frontend
 
 on:
   pull_request:
-    branches: [main]
+    branches: [master]
 
 jobs:
   eslint:
