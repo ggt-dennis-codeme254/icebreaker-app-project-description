@@ -113,3 +113,18 @@ Users should be able to navigate between the icebreaker cards in two ways:
 - Should the icebreakers be randomized each time a category is opened, so the experience feels fresh and unpredictable?
 - Should each card movement trigger a subtle "card click" sound effect?
 - [Optional] should there be a shuffle button within a category? Instead of randomizing the entry, maybe users can reshuffle the deck at anytime.
+
+## Server Setup
+### - Docker Setup
+Run `docker compose up`
+
+Visit `http://localhost:5173/`
+
+### - Manual Setup
+Run `yarn install` to install packages
+
+Run `yarn dev` to run server
+
+Visit `http://localhost:5173/`
+
+Run `yarn lint` for linting and formatting
